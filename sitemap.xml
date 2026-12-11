@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://pritanshmehta.pro/</loc>
-    <lastmod>2026-09-25</lastmod>
-  </url>
+<url><loc>https://pritanshmehta.pro/</loc></url>
+<url><loc>https://pritanshmehta.pro/about/</loc></url>
+<url><loc>https://pritanshmehta.pro/food-science/</loc></url>
+<url><loc>https://pritanshmehta.pro/kitchen-setup/</loc></url>
+<url><loc>https://pritanshmehta.pro/reviews-guides/</loc></url>
+<url><loc>https://pritanshmehta.pro/recipes/</loc></url>
+<url><loc>https://pritanshmehta.pro/editorial-policy/</loc></url>
+<url><loc>https://pritanshmehta.pro/corrections-policy/</loc></url>
+<url><loc>https://pritanshmehta.pro/affiliate-disclosure/</loc></url>
+<url><loc>https://pritanshmehta.pro/privacy-policy/</loc></url>
+<url><loc>https://pritanshmehta.pro/contact/</loc></url>
 </urlset>
